@@ -1,0 +1,33 @@
+import PageContainer from "src/components/container/PageContainer";
+import HeaderAlert from 'src/components/frontend-pages/shared/header/HeaderAlert';
+import HpHeader from 'src/components/frontend-pages/shared/header/HpHeader';
+import Team from 'src/components/frontend-pages/shared/team';
+import Reviews from 'src/components/frontend-pages/shared/reviews';
+import Pricing from 'src/components/frontend-pages/shared/pricing';
+import C2a from 'src/components/frontend-pages/shared/c2a';
+import Footer from 'src/components/frontend-pages/shared/footer';
+import Banner from 'src/components/frontend-pages/about/banner';
+import Process from 'src/components/frontend-pages/about/process';
+import KeyMetric from 'src/components/frontend-pages/about/key-metric';
+import ScrollToTop from 'src/components/frontend-pages/shared/scroll-to-top';
+
+const About = () => {
+    return (
+        <PageContainer title="About" description="this is About">
+
+            <HeaderAlert />
+            <HpHeader />
+            <Banner />
+            <Process />
+            <KeyMetric />
+            <Team />
+            <Reviews />
+            <Pricing />
+            <C2a />
+            <Footer />
+            <ScrollToTop />
+        </PageContainer>
+    );
+};
+
+export default About;

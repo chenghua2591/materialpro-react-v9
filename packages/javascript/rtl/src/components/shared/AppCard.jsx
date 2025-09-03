@@ -1,0 +1,24 @@
+// eslint-disable-next-line @typescript-eslint/ban-ts-comment
+// @ts-ignore
+import React, { useContext } from 'react';
+
+import { Card } from '@mui/material';
+
+import { CustomizerContext } from 'src/context/CustomizerContext';
+
+const AppCard = ({ children }) => {
+
+  const { isCardShadow } = useContext(CustomizerContext);
+
+  return (
+    <Card
+      sx={{ display: 'flex', p: 0 }}
+      elevation={isCardShadow ? 9 : 0}
+      variant={!isCardShadow ? 'outlined' : undefined}
+    >
+      {children}
+    </Card>
+  );
+};
+
+export default AppCard;

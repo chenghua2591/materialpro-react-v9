@@ -1,0 +1,50 @@
+{
+  "name": "main-vite-js",
+  "private": true,
+  "version": "5.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@casl/react": "5.0.0",
+    "@emotion/cache": "11.14.0",
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@emotion/server": "^11.11.0",
+    "@mui/icons-material": "7.1.0",
+    "@mui/lab": "7.0.0-beta.12",
+    "@mui/material": "7.1.0",
+    "@mui/utils": "7.1.0",
+    "@reduxjs/toolkit": "2.8.0",
+    "@svgr/rollup": "8.1.0",
+  
+    "@tabler/icons-react": "^3.31.0",
+    "i18next": "25.1.1",
+    "lodash": "4.17.21",
+    "react": "^19.1.0",
+    "react-dom": "19.1.0",
+    "react-helmet": "6.1.0",
+    "react-i18next": "15.5.1",
+    "react-router": "7.5.3",
+    "react-top-loading-bar": "^3.0.2",
+    "simplebar": "6.3.0",
+    "simplebar-react": "3.3.0",
+    "stylis-plugin-rtl": "2.1.1",
+    "yup": "1.6.1",
+    "react-apexcharts": "^1.7.0",
+    "apexcharts": "4.7.0",
+    "@iconify/react": "^6.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "eslint": "9.26.0",
+    "eslint-plugin-react": "7.37.5",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "eslint-plugin-react-refresh": "0.4.20",
+    "vite": "6.3.5"
+  }
+}

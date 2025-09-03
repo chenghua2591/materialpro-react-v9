@@ -1,0 +1,25 @@
+import Breadcrumb from "src/layouts/full/shared/breadcrumb/Breadcrumb";
+import PageContainer from 'src/components/container/PageContainer';
+import TableEditable from "src/components/react-table/TableEditable";
+
+const BCrumb = [
+  {
+    to: "/",
+    title: "Home",
+  },
+  {
+    title: "Editable React Table",
+  },
+];
+
+const EditableTable = () => {
+  return (
+    <PageContainer title="Editable Table" description="this is Editable Table">
+      {/* breadcrumb */}
+      <Breadcrumb title="Editable Table" items={BCrumb} />
+      {/* end breadcrumb */}
+      <TableEditable />
+    </PageContainer>
+  );
+};
+export default EditableTable;
